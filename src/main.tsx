@@ -14,9 +14,10 @@ import '@fontsource/poppins/600.css'
 import '@fontsource/poppins/700.css'
 import '@fontsource/lexend/300.css'
 import '@fontsource/inter/500.css'
-import '@fontsource/be-vietnam-pro/vietnamese-400.css'
-import '@fontsource/be-vietnam-pro/vietnamese-500.css'
-import '@fontsource/be-vietnam-pro/vietnamese-600.css'
+import '@fontsource/be-vietnam-pro/400.css'
+import '@fontsource/be-vietnam-pro/500.css'
+import '@fontsource/be-vietnam-pro/600.css'
+import '@fontsource/be-vietnam-pro/700.css'
 import './styles/main.css'
 const Info=({t}:{t:string})=><div className="wrap empty"><h1>{t}</h1><p>Nội dung đang được cập nhật.</p><Link className="btn blue" to="/">Về trang chủ</Link></div>
 createRoot(document.getElementById('root')!).render(<CartProvider><BrowserRouter><Routes><Route element={<Layout/>}>
