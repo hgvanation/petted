@@ -1,0 +1,10 @@
+import {Title,ContactBlock,img} from '../components/ui'
+const blocks:[string,string,string,string[]][]=[
+['Vision','#FFCDDB','fish',['Thay đổi góc nhìn của xã hội về sự mất mát thú cưng. Thương hiệu hướng tới việc biến nỗi đau biệt ly thành một trải nghiệm chữa lành nhân văn, nơi mỗi cuộc tiễn đưa là một lễ ăn mừng cho tình yêu vĩnh cửu và những ký ức đẹp đẽ đã qua.']],
+['Mission','#D6FDCC','cat',['Đối với thú cưng: Trao gửi sự tôn nghiêm trọn vẹn trong khoảnh khắc cuối cùng; đưa các em trở về với đồng cỏ tự nhiên, an yên chạy nhảy dưới bầu trời ngập nắng.','Đối với chủ nhân (Pet Parents): Trở thành điểm tựa cảm xúc bình an; lắng nghe, thấu hiểu và đồng hành chuyển hóa nỗi đau thành những kỷ vật nghệ thuật mang giá trị trường tồn.','Đối với cộng đồng: Lan tỏa thông điệp về tình yêu thương vô điều kiện, sự tử tế và trách nhiệm đối với động vật đến tận giây phút cuối cùng của hành trình sống']],
+['Philosophy','#CFEBFF','corgi',['Tại Petted, chúng tôi tin rằng hành trình của một thú cưng không dừng lại khi nhịp thở khép lại, mà tiếp nối vĩnh cửu trong ký ức và trái tim của người ở lại. Chúng tôi ở đây để giúp bạn gìn giữ từng khoảnh khắc ngọt ngào, biến sự chia ly thành lời tri ân sâu sắc dành cho một sinh mệnh đã mang đến niềm vui và sự ấm áp trọn vẹn cho gia đình.']]]
+export default function About(){return <>
+  <h1 className="sr">About Us: We offer beautiful and affordable options of pet cremation services when your beloved pet passed away. Our casket comes in a variety of styles, sizes, finishing and added decorations, tailored to your specific needs. We also have different designs for urn and pendants as a token of remembrance.</h1>
+  <div className="scroll"><img className="full" src={img('about-hero')} alt=""/></div>
+  {blocks.map(([t,c,pic,ps])=><section key={t} className={'note'+(t==='Mission'?' flip':'')}><figure className="pola"><img src={img(pic)} alt=""/></figure><div><Title c={c}>{t}</Title>{ps.map(x=><p key={x}>{x}</p>)}</div></section>)}
+  <ContactBlock/></>}
